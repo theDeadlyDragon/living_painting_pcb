@@ -488,7 +488,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "living_painting.kicad_pro",
+    "filename": "1-1.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -643,18 +643,18 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "living_painting.kicad_sch",
-        "name": "living_painting",
+        "filename": "1-1.kicad_sch",
+        "name": "1-1",
         "uuid": "ae0deaca-0b4f-4f51-b706-4e90b25f3abe"
       }
     ],
-    "used_designators": "U1,#PWR1-72,D1-36",
+    "used_designators": "R1-19,J1-4,#PWR63-73,U2-3",
     "variants": []
   },
   "sheets": [
     [
       "ae0deaca-0b4f-4f51-b706-4e90b25f3abe",
-      "living_painting"
+      "1-1"
     ]
   ],
   "text_variables": {},

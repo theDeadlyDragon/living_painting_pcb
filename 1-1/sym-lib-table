@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "esp32-s3 seeed") (type "KiCad") (uri "/Users/mauricebal/KiCad/living_painting/footprints/XIAO_ESP32_S3") (options "") (descr ""))
+)
