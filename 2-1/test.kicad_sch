@@ -2263,6 +2263,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 59.69) (xy 86.36 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2526f44-e25e-4ca4-8e26-65bbaf291376")
+	)
+	(wire
+		(pts
 			(xy 27.94 46.99) (xy 33.02 46.99)
 		)
 		(stroke
@@ -2350,6 +2360,16 @@
 			(type default)
 		)
 		(uuid "df96491f-a057-496d-a442-0dd5c376e5ca")
+	)
+	(wire
+		(pts
+			(xy 85.09 59.69) (xy 86.36 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e277fd58-5a0e-4b03-bd14-363e7b6f832e")
 	)
 	(wire
 		(pts
@@ -4520,6 +4540,84 @@
 			(project "2-1"
 				(path "/83e9c311-838d-47cd-b88e-83f4374b39ae"
 					(reference "#PWR0246")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 86.36 60.96 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "f3944e37-5134-442b-b56e-1b9eeb39ba79")
+		(property "Reference" "#PWR0315"
+			(at 86.36 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 86.36 66.04 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 86.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 86.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 86.36 60.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9d650a36-042c-44d3-b559-c0220ba8c607")
+		)
+		(instances
+			(project "2-1"
+				(path "/83e9c311-838d-47cd-b88e-83f4374b39ae"
+					(reference "#PWR0315")
 					(unit 1)
 				)
 			)
