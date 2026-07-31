@@ -3083,16 +3083,6 @@
 	)
 	(wire
 		(pts
-			(xy 16.51 33.02) (xy 20.32 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7df82645-f9fb-4a7c-82fb-8a00ea26e8b0")
-	)
-	(wire
-		(pts
 			(xy 355.6 213.36) (xy 355.6 215.9)
 		)
 		(stroke
@@ -4603,6 +4593,16 @@
 	)
 	(wire
 		(pts
+			(xy 19.05 33.02) (xy 20.32 33.02)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d0ef198b-1e61-43af-9855-afe76ceda780")
+	)
+	(wire
+		(pts
 			(xy 199.39 265.43) (xy 199.39 267.97)
 		)
 		(stroke
@@ -5621,15 +5621,29 @@
 		)
 		(uuid "fffbed00-7c02-4151-a935-8e89b3d2c9ce")
 	)
-	(label "DIN"
-		(at 16.51 33.02 180)
+	(global_label "DIN"
+		(shape input)
+		(at 19.05 33.02 180)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify right)
 		)
-		(uuid "1493f7df-d73d-46de-b6ef-245aa459f82b")
+		(uuid "1abee5a5-454d-4a25-ac68-4a6e64cb700d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 12.8595 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 	)
 	(symbol
 		(lib_id "power:VCC")
@@ -37183,7 +37197,7 @@
 				)
 			)
 		)
-		(property "Value" "R"
+		(property "Value" "330"
 			(at 24.13 29.21 90)
 			(show_name no)
 			(do_not_autoplace no)
