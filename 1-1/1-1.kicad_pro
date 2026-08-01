@@ -646,15 +646,24 @@
         "filename": "1-1.kicad_sch",
         "name": "1-1",
         "uuid": "ae0deaca-0b4f-4f51-b706-4e90b25f3abe"
+      },
+      {
+        "filename": "microcontroller.kicad_sch",
+        "name": "microcontroller",
+        "uuid": "65569442-c1ab-45c3-991f-ec2ec8a10e0b"
       }
     ],
-    "used_designators": "R1-19,J1-4,#PWR63-73,U2-3",
+    "used_designators": "R16,R21",
     "variants": []
   },
   "sheets": [
     [
       "ae0deaca-0b4f-4f51-b706-4e90b25f3abe",
       "1-1"
+    ],
+    [
+      "65569442-c1ab-45c3-991f-ec2ec8a10e0b",
+      "microcontroller"
     ]
   ],
   "text_variables": {},
